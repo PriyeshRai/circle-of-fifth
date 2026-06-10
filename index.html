@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0e13" />
+  <title>Circle of Fifths</title>
+
+  <!-- Local styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- React: draws the component -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+
+  <!-- Tone.js: synthesizes the chord sounds -->
+  <script src="https://unpkg.com/tone@14.7.77/build/Tone.js"></script>
+
+  <!-- Tailwind: provides layout utility classes used inside the component -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <div id="root"><div class="loader">LOADING…</div></div>
+
+  <!-- App code last, so React/Tone/Tailwind are ready by the time it runs -->
+  <script src="app.js"></script>
+</body>
+</html>
